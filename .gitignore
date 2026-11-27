@@ -20,3 +20,5 @@ status-help.txt
 result
 result-*
 .DS_Store
+config.bat
+node_modules
